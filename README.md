@@ -98,6 +98,22 @@
 
 `Python` `WebUI` `systemd` `DeepSeek API`
 
+## 直接下载
+
+本仓库自带可运行成品：
+
+```
+https://github.com/XxxGBRCxxX/huyou-deepseek/raw/main/dist/huyou-node-20261108-1930-ready.zip
+```
+
+[点此直接下载](https://github.com/XxxGBRCxxX/huyou-deepseek/raw/main/dist/huyou-node-20261108-1930-ready.zip)（29,113,244 字节 / 27.76 MB）—— 也可以到仓库 dist/ 目录自己取。
+
+```
+SHA256  8ed997ef2812c4d10ad06ac9de93b001fc2f18d71687d8e7d3c04827d237fbcf
+```
+
+解压后按包内 README 装依赖再启动（Node 18+）。
+
 ## 快速开始
 
 **用途**
