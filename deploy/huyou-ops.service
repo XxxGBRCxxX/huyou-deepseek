@@ -1,0 +1,18 @@
+[Unit]
+Description=Huyou ops scheduler (posts / replies / follow-back)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/huyou
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/huyou/.venv/bin/python /opt/huyou/core/scheduler.py --loop
+Restart=always
+RestartSec=20
+StandardOutput=append:/opt/huyou/logs/ops.log
+StandardError=append:/opt/huyou/logs/ops.log
+
+[Install]
+WantedBy=multi-user.target

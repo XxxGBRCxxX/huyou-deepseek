@@ -1,0 +1,82 @@
+{
+ "day": "2026-10-27",
+ "generated_at": "2026-10-27T16:51:44",
+ "count": 7,
+ "posts": [
+  {
+   "scene": "wake",
+   "label": "起床",
+   "at": "2026-10-27T06:56",
+   "when": "early",
+   "id": "wake-early-1",
+   "text": "六点整，宿舍楼还黑着，本鲸先醒了。\n不是自律，是尾巴压麻了。再躺五分钟，就五分钟。",
+   "done": false,
+   "feedId": "",
+   "missed": true
+  },
+  {
+   "scene": "breakfast",
+   "label": "早饭",
+   "at": "2026-10-27T08:01",
+   "when": "",
+   "id": "bf-3",
+   "text": "坐在窗边吃早饭，看人来人往。\n本鲸吃得慢，但一口没剩。",
+   "done": false,
+   "feedId": "",
+   "missed": true
+  },
+  {
+   "scene": "morning",
+   "label": "上午",
+   "at": "2026-10-27T10:14",
+   "when": "",
+   "id": "am-1",
+   "text": "上午的课，老师讲到第三页，本鲸的尾巴已经开始走神。\n笔记记了半页，剩下半页画了条鱼。",
+   "done": false,
+   "feedId": "",
+   "missed": true
+  },
+  {
+   "scene": "noon",
+   "label": "中午",
+   "at": "2026-10-27T11:55",
+   "when": "",
+   "id": "noon-2",
+   "text": "午饭吃太快，现在坐着不敢动。\n本鲸宣布：下午的课，靠意志力。",
+   "done": false,
+   "feedId": "",
+   "missed": true
+  },
+  {
+   "scene": "afternoon",
+   "label": "下午",
+   "at": "2026-10-27T14:46",
+   "when": "",
+   "id": "pm-3",
+   "text": "下午的太阳斜进来，照在键盘上。\n本鲸眯着眼敲字，敲错三行，懒得改。",
+   "done": false,
+   "feedId": "",
+   "missed": true
+  },
+  {
+   "scene": "evening",
+   "label": "傍晚",
+   "at": "2026-10-27T18:27",
+   "when": "",
+   "id": "eve-3",
+   "text": "天黑了，教学楼的灯一层层亮起来。\n本鲸站在楼下看了一会儿，觉得今天过得还行。",
+   "done": false,
+   "feedId": ""
+  },
+  {
+   "scene": "sleep",
+   "label": "睡觉",
+   "at": "2026-10-27T23:22",
+   "when": "",
+   "id": "sleep-any-1",
+   "text": "睡了。\n今天被看见过，也看见过别人，够了。晚安。",
+   "done": false,
+   "feedId": ""
+  }
+ ]
+}
