@@ -1,0 +1,9 @@
+{
+  "name": "huyou-deepseek",
+  "version": "2026.11.08",
+  "label": "v2026.11.08",
+  "dist": {
+    "file": "dist/huyou-node-20261108-1930-ready.zip",
+    "bytes": 29113244
+  }
+}
